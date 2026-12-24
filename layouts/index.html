@@ -27,7 +27,7 @@
 <body>
     <nav>
         {{ range .AllTranslations }}
-            <a href="{{ .Permalink }}">{{ .Language.LanguageName }}</a>
+            <a href="{{ .Permalink }}">{{ .Language.Label }}</a>
         {{ end }}
     </nav>
 
