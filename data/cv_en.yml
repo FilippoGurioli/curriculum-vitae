@@ -26,10 +26,18 @@ skills:
     values: [Microservices, REST API, gRPC, WebSockets, Event-Driven]
 
 experience:
+  - company: FlashStart
+    role: Software Engineer
+    location: Cesena, Italia
+    period: 2026 — Present
+    bullet_points:
+      - Develop the main company cloud platform structured as a cluster of microservices distributed on a global scale in replicas in order to provide customizability over the company DNS nodes.
+      - Grow inside an agile team coadiuvated by Computer Science and Engineering University.
+
   - company: Components Engine
     role: Software Engineer
     location: Cesena, Italy
-    period: 2024 — Present
+    period: 2024 — 2026
     bullet_points:
       - Architect and bootstrap the foundation of IAfterSales, the company's flagship enterprise product.
       - Develop a custom build automator tailored for internal product deployment, reducing manual build time by 75%.
