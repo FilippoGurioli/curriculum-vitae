@@ -4,10 +4,10 @@ title = 'My Curriculum Vitae'
 
 [languages]
   [languages.en]
-    languageName = 'English'
+    label = 'English'
     weight = 1
     contentDir = 'content/en'
   [languages.it]
-    languageName = 'Italiano'
+    label = 'Italiano'
     weight = 2
     contentDir = 'content/it'

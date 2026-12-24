@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {{ $dataKey := printf "cv_%s" .Lang }}
-    {{ $cv := index .Site.Data $dataKey }}
+    {{ $cv := index hugo.Data $dataKey }}
     <title>{{ $cv.header.name }} | {{ $cv.header.title }}</title>
     <style>
         :root { --text: #333; --accent: #0056b3; --light: #f4f4f4; }
